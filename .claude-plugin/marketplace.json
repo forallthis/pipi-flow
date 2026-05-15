@@ -1,0 +1,25 @@
+{
+  "name": "pipi-flow",
+  "description": "Pipi Flow Claude Code plugins for AI-maintained issue repair workflows.",
+  "owner": {
+    "name": "Black Mirror"
+  },
+  "metadata": {
+    "description": "Install Pipi Flow as a Claude Code plugin with a /pipi-flow command that auto-bootstraps repository config, detects common forge remotes, and runs issue repair lanes.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "pipi-flow",
+      "description": "Run Pipi Flow setup, forge sync, issue repair, agent execution, scheduler previews, PR creation, and merge flows from Claude Code.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Black Mirror"
+      },
+      "source": "./plugins/pipi-flow",
+      "category": "productivity",
+      "homepage": "https://github.com/forallthis/pipi-flow",
+      "strict": false
+    }
+  ]
+}

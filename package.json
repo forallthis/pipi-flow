@@ -1,0 +1,50 @@
+{
+  "name": "pipi-flow",
+  "version": "0.1.0",
+  "description": "Forge-neutral AI maintenance workflow protocol for Claude Code and Codex.",
+  "type": "module",
+  "author": "Black Mirror",
+  "bin": {
+    "pipi-flow": "./src/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/forallthis/pipi-flow.git"
+  },
+  "bugs": {
+    "url": "https://github.com/forallthis/pipi-flow/issues"
+  },
+  "homepage": "https://github.com/forallthis/pipi-flow#readme",
+  "keywords": [
+    "codex",
+    "claude-code",
+    "workflow",
+    "git",
+    "github",
+    "gitea",
+    "forgejo",
+    "maintenance",
+    "agent"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src/",
+    "docs/",
+    "plugins/",
+    ".agents/",
+    ".claude/",
+    ".claude-plugin/",
+    ".github/workflows/ci.yml",
+    "LICENSE",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/cli.js && node --check src/core/auth.js && node --check src/core/config.js && node --check src/core/git.js && node --check src/core/remote.js && node --check src/forge/http.js && node --check src/forge/index.js && node --check src/forge/types.js && node --check src/forge/github.js && node --check src/forge/gitea.js",
+    "verify": "npm run check && npm test"
+  },
+  "license": "MIT"
+}

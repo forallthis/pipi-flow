@@ -1,0 +1,30 @@
+{
+  "name": "pipi-flow",
+  "version": "0.1.0",
+  "description": "Codex wrapper for the Pipi Flow CLI and issue repair workflow.",
+  "author": {
+    "name": "Black Mirror"
+  },
+  "homepage": "https://github.com/forallthis/pipi-flow#readme",
+  "repository": "https://github.com/forallthis/pipi-flow",
+  "license": "MIT",
+  "keywords": ["codex", "workflow", "git", "github", "gitea", "forgejo", "maintenance"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Pipi Flow",
+    "shortDescription": "Run Pipi Flow maintenance and issue repair lanes from Codex.",
+    "longDescription": "Pipi Flow wraps a repository-local CLI workflow for forge sync, issue repair branch preparation, agent execution, review evidence capture, shipping, merge previews, and labeled issue scheduling. On first use, the wrapper bootstraps .pipi-flow/config.toml from Git remote metadata, auto-detects GitHub and Gitea/Forgejo-compatible HTTP remotes when possible, reports token availability, and configures Codex as the default repair agent.",
+    "developerName": "Black Mirror",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://github.com/forallthis/pipi-flow",
+    "defaultPrompt": [
+      "Set up Pipi Flow in this repo with automatic remote detection.",
+      "Run Pipi Flow status for this repo.",
+      "Sync forge issues with Pipi Flow.",
+      "Use Pipi Flow to fix issue 42.",
+      "Preview Pipi Flow scheduler work with dry run."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

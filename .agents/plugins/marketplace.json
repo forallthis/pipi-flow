@@ -1,0 +1,20 @@
+{
+  "name": "pipi-flow-local",
+  "interface": {
+    "displayName": "Pipi Flow Local"
+  },
+  "plugins": [
+    {
+      "name": "pipi-flow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pipi-flow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

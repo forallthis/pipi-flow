@@ -1,0 +1,8 @@
+{
+  "name": "pipi-flow",
+  "version": "0.1.0",
+  "description": "Run Pipi Flow maintenance workflows from Claude Code with automatic repository bootstrap.",
+  "author": {
+    "name": "Black Mirror"
+  }
+}
